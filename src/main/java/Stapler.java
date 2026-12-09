@@ -22,10 +22,14 @@ public class Stapler {
         myClosed = temp.myClosed;
     }
     public void closeStapler() {
+        myClosed = true;
+    }
+    public void openStapler() {
+        myClosed = false;
+    }
+    public void staple() {
 
     }
-    public void openStapler() { throw new UnsupportedOperationException("TODO: openStapler"); }
-    public void staple() { throw new UnsupportedOperationException("TODO: staple"); }
     public void addStaples(int moreStaples) { throw new UnsupportedOperationException("TODO: addStaples"); }
     public int numStaples() { throw new UnsupportedOperationException("TODO: numStaples"); }
     public int getCapacity() { throw new UnsupportedOperationException("TODO: getCapacity"); }
