@@ -4,12 +4,26 @@ public class Stapler {
     private int myCapacity;
     private boolean myClosed;
     /** Start empty, with capacity 250, and closed. */
-    public Stapler() { throw new UnsupportedOperationException("TODO: default constructor"); }
+    public Stapler() {
+        myStaples = 0;
+        myCapacity = 250;
+        myClosed = false;
+    }
     /** The arguments are valid. */
-    public Stapler(int staples, int capacity, boolean closed) { throw new UnsupportedOperationException("TODO: constructor"); }
+    public Stapler(int staples, int capacity, boolean closed) {
+        myStaples = staples;
+        myCapacity = capacity;
+        myClosed = closed;
+    }
     /** Copy all three values from temp. */
-    public Stapler(Stapler temp) { throw new UnsupportedOperationException("TODO: copy constructor"); }
-    public void closeStapler() { throw new UnsupportedOperationException("TODO: closeStapler"); }
+    public Stapler(Stapler temp) {
+        myStaples = temp.myStaples;
+        myCapacity = temp.myCapacity;
+        myClosed = temp.myClosed;
+    }
+    public void closeStapler() {
+
+    }
     public void openStapler() { throw new UnsupportedOperationException("TODO: openStapler"); }
     public void staple() { throw new UnsupportedOperationException("TODO: staple"); }
     public void addStaples(int moreStaples) { throw new UnsupportedOperationException("TODO: addStaples"); }
