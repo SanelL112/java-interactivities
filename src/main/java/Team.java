@@ -1,3 +1,19 @@
+/*
+ * CODECHECK PRACTICE: TEAM
+ * Replace each TODO / UnsupportedOperationException with your own code.
+ *
+ * 1. Store each team's name and points. A new team starts at 0 points.
+ * 2. The constructor takes the name. getName() and getPoints() return
+ *    the current values. The two point constants are already provided.
+ * 3. playGame(other, myScore, otherScore): give 3 points to the team
+ *    with the higher game score. On a tie, give each team 1 point.
+ *    The losing team gets no points; the other team can be the winner.
+ * 4. leader(other): return the actual Team with more accumulated points.
+ *    If points are tied, return this Team.
+ *
+ * In IntelliJ, run TeamTest using the green arrow next to the test class.
+ * Original activity: https://codecheck.io/files/2611171456xqbfhczn7vpk4uei56ile8dp
+ */
 /** A team starts with zero points. A win earns 3 points; a tie earns 1 point for each team. */
 public class Team {
     public static final int WIN_POINTS = 3;
